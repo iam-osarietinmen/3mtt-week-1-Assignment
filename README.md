@@ -1,4 +1,4 @@
-# 3MTT x DHF - Week 1 Assignment - Cloud Computing
+# Microsoft Azure Free Tier Account Creation Guideline - Cloud Computing
 
 ## Task 1: Account Registration
 **Completed the following:**
